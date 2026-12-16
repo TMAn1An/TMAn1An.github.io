@@ -3,8 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Md Mainul Islam | Full-Stack Developer</title>
-  <meta name="description" content="Md Mainul Islam, a full-stack developer from Dhaka building scalable web products and real-world digital solutions.">
+  <title>Md Mainul Islam | Software Engineer</title>
+  <meta name="description" content="Md Mainul Islam: software engineer, final-year CSE student at IUBAT and founder of UnWait, the company behind LiveQueue. Full-stack web, mobile and real-time systems, plus Bengali NLP research.">
+  <link rel="canonical" href="https://mainul.pro.bd/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mainul.pro.bd/">
+  <meta property="og:title" content="Md Mainul Islam | Software Engineer">
+  <meta property="og:description" content="Founder of UnWait (LiveQueue). Full-stack web, mobile and real-time systems; Bengali NLP research.">
+  <meta property="og:image" content="https://mainul.pro.bd/profile.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#0b0f13">
+  <link rel="icon" href="profile.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -677,20 +686,46 @@
         font-size: clamp(1.85rem, 8vw, 2.4rem);
       }
     }
+  
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--teal-300); outline-offset: 3px; }
+    .feature { display: grid; gap: 22px; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: start; }
+    .feature ul, .project ul { padding-left: 18px; color: var(--slate-300); font-size: 0.95rem; }
+    .feature li { margin-bottom: 6px; }
+    .kpis { display: grid; gap: 12px; }
+    .kpis .card h4 { font-family: var(--font-heading); font-size: 1.6rem; color: #f7fbff; line-height: 1.1; }
+    .kpis .card p { color: var(--slate-300); font-size: 0.88rem; }
+    .project .tags { margin-bottom: 12px; }
+    .project .links { display: flex; flex-wrap: wrap; gap: 14px; }
+    .project .links a:hover, .feature a:hover { text-decoration: underline; }
+    .project .meta { font-family: var(--font-mono); font-size: 0.72rem; color: var(--teal-300); margin-bottom: 6px; display: block; }
+    .list { display: grid; gap: 12px; }
+    .list .card h4 { font-family: var(--font-heading); font-size: 1.05rem; color: #f7fbff; margin-bottom: 4px; }
+    .list .card p { color: var(--slate-300); font-size: 0.93rem; }
+    .contact-grid { display: grid; gap: 10px; margin-bottom: 18px; }
+    .contact-grid a { color: var(--slate-200); text-decoration: none; font-family: var(--font-mono); font-size: 0.9rem; }
+    .contact-grid a:hover { color: var(--amber-300); }
+    .note { font-size: 0.85rem; color: var(--slate-300); margin-top: 14px; }
+    @media (max-width: 900px) { .feature { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
   </style>
 </head>
 <body>
   <div class="mobile-topbar">
     <div class="mobile-brand">Md Mainul Islam</div>
-    <button class="menu-btn" id="menu-btn" aria-label="Toggle menu">☰</button>
+    <button class="menu-btn" id="menu-btn" aria-label="Toggle menu" aria-controls="mobile-drawer">☰</button>
   </div>
 
   <nav class="mobile-drawer" id="mobile-drawer">
     <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
+    <a href="#unwait">UnWait</a>
     <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#research">Research</a>
+    <a href="#skills">Skills</a>
+    <a href="#awards">Awards</a>
     <a href="#contact">Contact</a>
   </nav>
 
@@ -700,17 +735,19 @@
         <img src="profile.jpg" alt="Md Mainul Islam" class="profile-photo">
         <div class="profile-meta">
           <h1>Md Mainul Islam</h1>
-          <p>Full-Stack Developer</p>
-          <div class="location-badge">Based in Dhaka, Bangladesh</div>
+          <p>Software Engineer · Founder, UnWait</p>
+          <div class="location-badge">Gazipur, Dhaka, Bangladesh</div>
         </div>
       </div>
 
       <nav class="sidebar-nav" id="sidebar-nav">
         <a href="#home" class="active">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
+        <a href="#unwait">UnWait</a>
         <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#skills">Skills</a>
+        <a href="#awards">Awards</a>
         <a href="#contact">Contact</a>
       </nav>
 
@@ -727,7 +764,7 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7.5C5.328 7.5 6 8.172 6 9v10.5c0 .828-.672 1.5-1.5 1.5h-3C.672 21 0 20.328 0 19.5V9c0-.828.672-1.5 1.5-1.5h3zm9-4.5c.828 0 1.5.672 1.5 1.5v15c0 .828-.672 1.5-1.5 1.5h-3c-.828 0-1.5-.672-1.5-1.5v-15c0-.828.672-1.5 1.5-1.5h3zm9 7.5c.828 0 1.5.672 1.5 1.5v7.5c0 .828-.672 1.5-1.5 1.5h-3c-.828 0-1.5-.672-1.5-1.5V12c0-.828.672-1.5 1.5-1.5h3z"/></svg>
           <span class="sr-only">Codeforces</span>
         </a>
-        <a href="mailto:this.mainul@gmail.com" aria-label="Email" class="social-email">
+        <a href="mailto:mainulislam9709@gmail.com" aria-label="Email" class="social-email">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20c1.1 0 2 .9 2 2v10c0 1.1-.9 2-2 2H2c-1.1 0-2-.9-2-2V7c0-1.1.9-2 2-2zm0 2v.01L12 13l10-5.99V7H2zm20 10V9.25l-9.48 5.69a1 1 0 0 1-1.04 0L2 9.25V17h20z"/></svg>
           <span class="sr-only">Email</span>
         </a>
@@ -740,52 +777,189 @@
           <img src="profile.jpg" alt="Md Mainul Islam" class="mobile-profile-photo">
           <div class="mobile-profile-text">
             <h2>Md Mainul Islam</h2>
-            <p>Full-Stack Developer</p>
-            <div class="location-badge">Based in Dhaka, Bangladesh</div>
+            <p>Software Engineer · Founder, UnWait</p>
+            <div class="location-badge">Gazipur, Dhaka, Bangladesh</div>
           </div>
         </div>
       </section>
 
       <section class="hero reveal" id="home">
         <div class="section-inner">
-          <div class="eyebrow">Digital Product Engineer</div>
-          <h2>Building reliable software for real people. <span>I turn ideas into polished products.</span></h2>
+          <div class="eyebrow">Software Engineer</div>
+          <h2>I build software that people use every day. <span>From the database to the phone in their hand.</span></h2>
           <p>
-            Award-winning Computer Science undergraduate and freelance full-stack developer. I build web systems that are fast, scalable, and crafted with attention to detail from backend architecture to user-facing polish.
+            Final-year CSE student at IUBAT and founder of UnWait, the company behind LiveQueue, a real-time queue
+            platform running in production. Since 2021 I have shipped web, mobile and backend systems for clients in the
+            United States and Australia. I work specification-first with AI coding agents (Claude Code): I write the
+            requirements and architecture, review every change, and own testing, security and deployment.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">Explore Work</a>
+            <a class="btn btn-primary" href="#unwait">See LiveQueue</a>
+            <a class="btn btn-outline" href="#projects">Explore Work</a>
             <a class="btn btn-outline" href="https://github.com/TMAn1An" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
           </div>
         </div>
       </section>
 
-      <section class="about reveal" id="about">
+      <section class="reveal" id="unwait">
         <div class="section-inner">
-          <div class="eyebrow">About</div>
-          <h3 class="section-title">Logic, creativity, and execution.</h3>
-          <p>
-            I am a Computer Science undergraduate at IUBAT with hands-on experience delivering full-stack projects to international clients. I focus on clean architecture, maintainable code, and practical product outcomes.
-          </p>
-          <p>
-            From real-time systems with SignalR to database-driven platforms in SQL Server and MySQL, I enjoy solving hard technical problems and shipping quality software.
-          </p>
-          <div class="stat-grid">
-            <div class="card stat">
-              <h3>10+</h3>
-              <p>Client projects delivered</p>
+          <div class="eyebrow">Founder · Aug 2026 – Present</div>
+          <h3 class="section-title">UnWait · LiveQueue</h3>
+          <div class="feature">
+            <div>
+              <p class="about" style="color:var(--slate-300);margin-bottom:14px">
+                LiveQueue lets clinics, banks and service counters run their lines remotely. Customers join by QR code,
+                get a token, watch their live position and are notified before their turn, so they can wait anywhere.
+              </p>
+              <ul>
+                <li>Multi-tenant backend (Node.js, Express, TypeScript, PostgreSQL, Prisma) with strict per-organization isolation, roles and permissions, rate limiting and audit logs.</li>
+                <li>Transactional token engine: idempotent creation, per-queue numbering and a central state machine, so retries never create duplicate tokens.</li>
+                <li>React staff dashboard and Flutter Android app, with Socket.io live updates and Firebase push notifications.</li>
+                <li>Deployed on Render and Cloudflare with continuous deployment.</li>
+              </ul>
+              <div class="tags" style="margin-top:14px">
+                <span class="tag">TypeScript</span><span class="tag">PostgreSQL</span><span class="tag">Prisma</span>
+                <span class="tag">React</span><span class="tag">Flutter</span><span class="tag">Socket.io</span><span class="tag">FCM</span>
+              </div>
             </div>
-            <div class="card stat">
-              <h3>3.50</h3>
-              <p>CGPA (B.Sc. CSE)</p>
+            <div class="kpis">
+              <div class="card"><h4>v1.0.3</h4><p>Android app released to production</p></div>
+              <div class="card"><h4>~950</h4><p>Automated tests across backend, dashboard and mobile</p></div>
+              <div class="card"><h4>3 apps</h4><p>API, staff dashboard and customer mobile app</p></div>
             </div>
-            <div class="card stat">
-              <h3>2x</h3>
-              <p>Pitch competition winner</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="reveal" id="experience">
+        <div class="section-inner">
+          <div class="eyebrow">Experience</div>
+          <h3 class="section-title">Delivery and leadership</h3>
+          <div class="timeline">
+            <article class="timeline-item">
+              <span class="timeline-date">Aug 2026 – Present</span>
+              <h4>Founder &amp; Lead Developer</h4>
+              <p>UnWait · LiveQueue</p>
+              <ul>
+                <li>Product, architecture and development of a multi-tenant real-time queue platform.</li>
+              </ul>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-date">2021 – Present</span>
+              <h4>Freelance Full-Stack Developer</h4>
+              <p>Self-employed · Fiverr and direct clients</p>
+              <ul>
+                <li>Delivered 10+ websites for clients in the United States and Australia with WordPress, WooCommerce, Elementor and custom plugins, including Elevation Exteriors and Kaizen Lawn.</li>
+                <li><strong>TDA Studbook</strong> for Thoroughbred Derivatives Australia: built and handed over a digital horse registry (Next.js, Express, PostgreSQL, Prisma) with membership and finance, role-based access and audit, PayPal payments, Cloudflare R2 storage and certificates. Now adding features the client requested after handover.</li>
+              </ul>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-date">Feb 2026 – Present</span>
+              <h4>Vice Chair</h4>
+              <p>IEEE IUBAT Student Branch</p>
+              <ul>
+                <li>Leading branch operations and technical initiatives; built the branch website and certificate system.</li>
+              </ul>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-date">Activities</span>
+              <h4>Executive Member, BASIS Students' Forum (IUBAT) · Former Executive Volunteer, IUBAT IT Society</h4>
+              <ul>
+                <li>Organized seminars and programming contests. Graduate of BYLC Building Bridges through Leadership Training.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="reveal" id="projects">
+        <div class="section-inner">
+          <div class="eyebrow">Projects</div>
+          <h3 class="section-title">Selected work</h3>
+          <div class="project-grid">
+            <article class="card project">
+              <span class="meta">Laravel 12 · PHP · MySQL</span>
+              <h4>IEEE IUBAT Website &amp; Certificates</h4>
+              <p>Branch website plus an admin certificate system: template editor, bulk PDF generation, QR verification, revocation and audit log.</p>
+            </article>
+            <article class="card project">
+              <span class="meta">Cloudflare Workers · Turso · PWA</span>
+              <h4>IUBAT Bus Tracker</h4>
+              <p>Live, crowd-powered campus bus tracker with a 3D map, push reminders and leaderboards. Open source, free to run.</p>
+              <div class="links">
+                <a href="https://bustracker.iubat.workers.dev" target="_blank" rel="noopener noreferrer">Live app</a>
+                <a href="https://github.com/TMAn1An/bustracker" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
+            </article>
+            <article class="card project">
+              <span class="meta">TypeScript · SSLCommerz</span>
+              <h4>Admission Management System</h4>
+              <p>Applicant portal and staff workspace with online fees via bKash, Nagad and cards; payments are re-validated so none is credited twice.</p>
+              <div class="links">
+                <a href="https://admission-management-system-tdx7.vercel.app" target="_blank" rel="noopener noreferrer">Live demo</a>
+                <a href="https://github.com/TMAn1An/admission-management-system" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
+            </article>
+            <article class="card project">
+              <span class="meta">ASP.NET Core 8 · SignalR</span>
+              <h4>Music Space</h4>
+              <p>Listen to YouTube music in sync with friends: shared queue, chat and reactions on one server-owned playback clock. Open source.</p>
+              <div class="links">
+                <a href="https://music-space-chi.vercel.app" target="_blank" rel="noopener noreferrer">Live app</a>
+                <a href="https://github.com/binarywear/Shared-Music-Space" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
+            </article>
+            <article class="card project">
+              <span class="meta">Python · Computer vision</span>
+              <h4>IconTrace</h4>
+              <p>Turns sheets of raster line icons into clean single-centerline vectors (SVG, EPS, AI) with exact lines and arcs.</p>
+              <div class="links">
+                <a href="https://vectorizer-vert.vercel.app" target="_blank" rel="noopener noreferrer">Live demo</a>
+              </div>
+            </article>
+            <article class="card project">
+              <span class="meta">TypeScript · English / বাংলা</span>
+              <h4>NyayPath</h4>
+              <p>Helps people in Bangladesh understand their legal rights and request free consultations from volunteer lawyers.</p>
+              <div class="links">
+                <a href="https://nyaypath-rust.vercel.app" target="_blank" rel="noopener noreferrer">Live app</a>
+                <a href="https://github.com/TMAn1An/lawyer-firm-management-system" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
+            </article>
+            <article class="card project">
+              <span class="meta">TypeScript · English / বাংলা</span>
+              <h4>Animal Rescue Dhaka</h4>
+              <p>Anyone can report an animal in need; staff triage the case and dispatch a volunteer rescuer.</p>
+              <div class="links">
+                <a href="https://animal-rescue-dhaka.vercel.app" target="_blank" rel="noopener noreferrer">Live app</a>
+                <a href="https://github.com/TMAn1An/Animal-Rescue-Management-System" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
+            </article>
+            <article class="card project">
+              <span class="meta">TypeScript · English / বাংলা</span>
+              <h4>Relief Management System</h4>
+              <p>Runs a relief program for widows, the elderly and people with disabilities: applications, approval, relief cards and distribution.</p>
+              <div class="links">
+                <a href="https://relief-management-system.vercel.app" target="_blank" rel="noopener noreferrer">Live app</a>
+                <a href="https://github.com/TMAn1An/Relief_Management_System" target="_blank" rel="noopener noreferrer">Code</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="reveal" id="research">
+        <div class="section-inner">
+          <div class="eyebrow">Research</div>
+          <h3 class="section-title">Bengali NLP</h3>
+          <div class="list">
+            <div class="card">
+              <h4>BanSpanHall: A Human-Annotated Benchmark for Span-Level Hallucination Detection in Bengali</h4>
+              <p>Undergraduate thesis. Marks the exact spans of AI-generated Bengali text that evidence does not support. Preparing a submission to the CHOMPS workshop (December 2026).</p>
             </div>
-            <div class="card stat">
-              <h3>2021+</h3>
-              <p>Freelancing experience</p>
+            <div class="card">
+              <h4>Bengali Question Answering</h4>
+              <p>Fine-tuning and evaluating BanglaBERT and XLM-R on the BanglaQuAD dataset. Paper in preparation.</p>
             </div>
           </div>
         </div>
@@ -799,106 +973,46 @@
             <div class="card">
               <h4>Languages</h4>
               <div class="tags">
-                <span class="tag">C++</span>
-                <span class="tag">C#</span>
-                <span class="tag">PHP</span>
-                <span class="tag">C</span>
-                <span class="tag">Python</span>
+                <span class="tag">C</span><span class="tag">C++</span><span class="tag">C#</span><span class="tag">PHP</span>
+                <span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">Dart</span>
               </div>
             </div>
             <div class="card">
-              <h4>Web Development</h4>
+              <h4>Web &amp; Mobile</h4>
               <div class="tags">
-                <span class="tag">ASP.NET Core</span>
-                <span class="tag">SignalR</span>
-                <span class="tag">WordPress</span>
-                <span class="tag">HTML / CSS</span>
-                <span class="tag">Tailwind</span>
+                <span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Node.js / Express</span><span class="tag">Laravel</span>
+                <span class="tag">ASP.NET Core</span><span class="tag">Flask</span><span class="tag">Flutter</span><span class="tag">Tailwind CSS</span>
               </div>
             </div>
             <div class="card">
-              <h4>Data & Tools</h4>
+              <h4>Data &amp; Real-time</h4>
               <div class="tags">
-                <span class="tag">SQL Server</span>
-                <span class="tag">MySQL</span>
-                <span class="tag">EF Core</span>
-                <span class="tag">Git</span>
-                <span class="tag">Linux</span>
+                <span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">SQL Server</span><span class="tag">Prisma</span>
+                <span class="tag">Firebase</span><span class="tag">Socket.io</span><span class="tag">SignalR</span>
               </div>
             </div>
             <div class="card">
-              <h4>Focus Areas</h4>
+              <h4>Cloud, Payments &amp; Practice</h4>
               <div class="tags">
-                <span class="tag">System Design</span>
-                <span class="tag">Performance</span>
-                <span class="tag">SEO</span>
-                <span class="tag">UX Refinement</span>
+                <span class="tag">Linux VPS</span><span class="tag">Docker</span><span class="tag">Cloudflare</span><span class="tag">Render</span>
+                <span class="tag">Vercel</span><span class="tag">GitHub Actions</span><span class="tag">PayPal</span><span class="tag">SSLCommerz</span>
+                <span class="tag">Automated testing</span><span class="tag">Claude Code</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="reveal" id="projects">
+      <section class="reveal" id="awards">
         <div class="section-inner">
-          <div class="eyebrow">Projects</div>
-          <h3 class="section-title">Selected work</h3>
-          <div class="project-grid">
-            <article class="card project">
-              <h4>Kotha-Bondhu</h4>
-              <p>Voice-first mental health platform for feature-phone users in underserved regions.</p>
-              <a href="#">Winner - SympSIST 2026</a>
-            </article>
-            <article class="card project">
-              <h4>Shared Music Space</h4>
-              <p>Real-time synchronized streaming with chat and drift-correction logic.</p>
-              <a href="https://github.com/TMAn1An/Shared-Music-Space" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-            </article>
-            <article class="card project">
-              <h4>Animal Rescue Management</h4>
-              <p>Complete workflow platform for rescue intake, treatment, volunteers, and adoptions.</p>
-              <a href="https://github.com/TMAn1An/Animal-Rescue-Management-System" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-            </article>
-            <article class="card project">
-              <h4>Lawyer Firm Portal</h4>
-              <p>Case tracking and appointment management for modern legal practices.</p>
-              <a href="https://github.com/TMAn1An/lawyer-firm-management-system" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="reveal" id="experience">
-        <div class="section-inner">
-          <div class="eyebrow">Experience</div>
-          <h3 class="section-title">Leadership and delivery journey</h3>
-          <div class="timeline">
-            <article class="timeline-item">
-              <span class="timeline-date">Feb 2026 - Present</span>
-              <h4>Vice Chair</h4>
-              <p>IEEE IUBAT Student Branch</p>
-              <ul>
-                <li>Leading executive operations and technical initiatives for student members.</li>
-                <li>Coordinating workshops, seminars, and collaboration with IEEE Bangladesh Section.</li>
-              </ul>
-            </article>
-            <article class="timeline-item">
-              <span class="timeline-date">2021 - Present</span>
-              <h4>Freelance Full-Stack Developer</h4>
-              <p>Self-Employed (Fiverr)</p>
-              <ul>
-                <li>Delivered custom software products for international clients end-to-end.</li>
-                <li>Managed requirements, implementation, deployment, and post-launch support.</li>
-              </ul>
-            </article>
-            <article class="timeline-item">
-              <span class="timeline-date">Current</span>
-              <h4>Executive Member</h4>
-              <p>BASIS Students' Forum - IUBAT</p>
-              <ul>
-                <li>Contributing to national ICT-focused student programs and peer mentorship.</li>
-              </ul>
-            </article>
+          <div class="eyebrow">Awards &amp; Education</div>
+          <h3 class="section-title">Recognition</h3>
+          <div class="list">
+            <div class="card"><h4>Champion · Level Up with AI</h4><p>Reinventing Campus Connect Workshop Fest, powered by Infinix and Google Cloud.</p></div>
+            <div class="card"><h4>Pitch Competition Winner · SympSIST 2025</h4><p>Team The TXD, for Kotha-Bondhu, a voice-first mental health support concept for smartphones and basic feature phones.</p></div>
+            <div class="card"><h4>ICPC Asia Dhaka Regional 2026</h4><p>Qualified for the onsite contest (19 December 2026); competed in the preliminary round every year since 2023.</p></div>
+            <div class="card"><h4>BUBT Collaborative Programming Contest 2025</h4><p>Onsite contestant. Codeforces <a href="https://codeforces.com/profile/TM_An1An" target="_blank" rel="noopener noreferrer" style="color:var(--sky-400)">TM_An1An</a> · VJudge M019.</p></div>
+            <div class="card"><h4>B.Sc. in Computer Science and Engineering · IUBAT</h4><p>2023 – expected May 2027 · CGPA 3.36 / 4.00</p></div>
           </div>
         </div>
       </section>
@@ -906,16 +1020,20 @@
       <section class="contact reveal" id="contact">
         <div class="section-inner">
           <div class="eyebrow">Contact</div>
-          <h3 class="section-title">Let us build something meaningful.</h3>
+          <h3 class="section-title">Let's build something useful.</h3>
           <p>
-            I am available for freelance projects, collaborations, and full-time opportunities.
-            If you have an idea to build, I would love to discuss it.
+            Open to full-time software engineering roles, internships, freelance projects and research collaboration.
           </p>
-          <a class="email-link" href="mailto:this.mainul@gmail.com">this.mainul@gmail.com</a>
-          <div>
-            <a class="btn btn-primary" href="mailto:this.mainul@gmail.com">Say Hello</a>
+          <a class="email-link" href="mailto:mainulislam9709@gmail.com">mainulislam9709@gmail.com</a>
+          <div class="contact-grid">
+            <a href="mailto:23203037@iubat.edu">23203037@iubat.edu (university)</a>
+            <a href="https://www.linkedin.com/in/moyeenulislammollik/" target="_blank" rel="noopener noreferrer">linkedin.com/in/moyeenulislammollik</a>
+            <a href="https://github.com/TMAn1An" target="_blank" rel="noopener noreferrer">github.com/TMAn1An</a>
           </div>
-          <p class="footer-note">Copyright 2026 Md Mainul Islam. Designed and engineered with care.</p>
+          <div>
+            <a class="btn btn-primary" href="mailto:mainulislam9709@gmail.com">Say Hello</a>
+          </div>
+          <p class="footer-note">© 2026 Md Mainul Islam · mainul.pro.bd</p>
         </div>
       </section>
     </main>
